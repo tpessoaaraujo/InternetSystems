@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Thiago Pessoa Araujo">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with DOM</title>
+</head>
+<body>
+    <h1>Getting Started with DOM</h1>
+    <p>This is a simple example to get started with the Document Object Model (DOM).</p>
+    <p id="result"></p>
+    <button>Click Here</button>
+    <script>
+        document.querySelector("button").addEventListener("click", function() {
+            document.getElementById("result").innerHTML = "Button clicked!";
+        });
+    </script>
+</body>
+</html>

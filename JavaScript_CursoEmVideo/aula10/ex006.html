@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Thiago Pessoa Araujo">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Events</title>
+    <style>
+        div#area {
+            font: normal 16px Arial, sans-serif;
+            background-color: greenyellow;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM Events</h1>
+    <p>This is a simple example to demonstrate DOM events.</p>
+    <div id="area">
+        Interact with me!
+    </div>
+    <script>
+        var area = document.querySelector("#area");
+        area.addEventListener("click", handleClick);
+        area.addEventListener("mouseenter", handleMouseEnter);
+        area.addEventListener("mouseout", handleMouseOut);
+
+        function handleClick() {    
+            area.innerHTML = "You clicked the area!";
+            area.style.backgroundColor = "lightblue";
+        }
+
+        function handleMouseEnter() {
+            area.innerHTML = "Mouse is over the area!";
+            area.style.backgroundColor = "lightgreen";
+        }
+
+        function handleMouseOut() {
+            area.innerHTML = "Mouse is out of the area!";
+            area.style.backgroundColor = "greenyellow";
+        }
+    </script>
+</body>
+</html>

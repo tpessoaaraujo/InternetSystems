@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Thiago Pessoa Araujo">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Fines System</title>
+</head>
+<body>
+    <h1>Traffic Fines System</h1>
+    <form>
+        <label for="speed">Enter your speed (Km/h):</label>
+        <input type="number" id="speed" name="speed" required>
+        <button type="submit">Check Speed</button>
+        <p class="result"></p>
+    </form>
+    <script>
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const speed = Number(document.getElementById('speed').value);
+            const result = document.querySelector('.result');
+            if (speed > 60) {
+                result.textContent = 'You exceeded the speed limit. FINED!';
+            } else {
+                result.textContent = 'You are within the speed limit.';
+            }
+        });
+    </script>
+</body>
+</html>
